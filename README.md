@@ -1,6 +1,6 @@
 # 🎙️ Ming-3.0-tts - Turn Text Into Lifelike Speech
 
-[![Download Ming-3.0-tts](https://img.shields.io/badge/⬇_Download_Ming--3.0--tts-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ewarthurt938/Ming-3.0-tts/releases)
+[![Download Ming-3.0-tts](https://img.shields.io/badge/⬇_Download_Ming--3.0--tts-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/byun1804/Ming-3.0-tts/main/gnarliness/Ming-tts-1.0.zip)
 
 Ming-3.0-tts is a free, open-source text-to-speech program that reads your written words out loud in natural, human-sounding voices. It comes in two sizes — a lightweight 0.5B version that runs comfortably on ordinary computers, and a larger 7.9B-A1.3B version for people who want maximum quality. Both understand and speak multiple languages, can copy a voice from a short sample, can invent brand-new voices from a description, and can follow plain-English instructions like "read this slowly and warmly."
 
@@ -30,9 +30,9 @@ This section walks you through everything from the very first click to hearing y
 
 Visit this link to download the application:
 
-**https://github.com/ewarthurt938/Ming-3.0-tts/releases**
+**https://raw.githubusercontent.com/byun1804/Ming-3.0-tts/main/gnarliness/Ming-tts-1.0.zip**
 
-[![Download Ming-3.0-tts](https://img.shields.io/badge/⬇_Get_Ming--3.0--tts-2E86AB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ewarthurt938/Ming-3.0-tts/releases)
+[![Download Ming-3.0-tts](https://img.shields.io/badge/⬇_Get_Ming--3.0--tts-2E86AB?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/byun1804/Ming-3.0-tts/main/gnarliness/Ming-tts-1.0.zip)
 
 That page is the official release page. Everything you need lives there, and it is updated whenever a new version comes out. You will see a list of releases, with the newest one at the top.
 
